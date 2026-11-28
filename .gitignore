@@ -1,0 +1,6 @@
+.vs/
+x64/
+Debug/
+Release/
+*.user.props
+.DS_Store
